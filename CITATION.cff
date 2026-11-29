@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "Classical vs. Spiking Neural Networks on MNIST"
+type: software
+authors:
+  - family-names: "Carrillo Cabrera"
+    given-names: "Valeria"
+repository-code: "https://github.com/vccboom/MNIST-classification-NN-vs-SNN"
+license: MIT
+keywords: [spiking neural networks, snnTorch, MNIST, rate coding, latency coding, surrogate gradients]
+preferred-citation:
+  type: thesis
+  title: "Análisis comparativo entre redes neuronales clásicas y su versión de impulso"
+  authors:
+    - family-names: "Carrillo Cabrera"
+      given-names: "Valeria"
+  thesis-type: "B.Sc. thesis (Proyecto Integrador de Modelación Matemática)"
+  institution:
+    name: "Universidad de Guadalajara, Centro Universitario de Ciencias Exactas e Ingenierías"
+    city: "Guadalajara"
+    country: MX
+  year: 2025
+  month: 3
+  url: "https://hdl.handle.net/20.500.12104/110368"
