@@ -1,0 +1,4 @@
+label,epochs,num_steps,num_params,mean_accuracy,std_accuracy
+NN (ReLU),10,-,381610,97.7,0.23
+SNN rate coding,2,15,381610,94.58,0.95
+SNN latency coding,10,30,381610,96.99,0.22

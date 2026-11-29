@@ -1,0 +1,3 @@
+model,hidden_sizes,epochs,num_steps,mean_accuracy,std_accuracy,mean_train_time_s,mean_inference_time_s
+NN,[480],10,-,97.6593,0.2036529155205004,13.67744994878769,0.1208715415000915
+SNN-latency,[480],10,30,96.9771,0.2525521530298244,545.6786693048477,5.922032389640808
