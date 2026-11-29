@@ -1,0 +1,7 @@
+# Tested with Python 3.8, torch 1.13.1, torchvision 0.14.1, snntorch 0.9.1
+torch>=1.13
+torchvision>=0.14
+snntorch>=0.9
+numpy
+pandas
+matplotlib
